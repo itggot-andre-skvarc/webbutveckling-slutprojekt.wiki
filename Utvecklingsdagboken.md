@@ -1,3 +1,13 @@
+# 19/04/25
+# Det som gick bra
+Jag löste mitt problem med gridet genom att jag skapa induviduella divar till varje plats i gridet, det blir lite mer kod att skriva men tycker att det är lättare att förstå sig på. Sedan lade jag in min bilder i topp text, i gridet.
+
+# Det som gick mindre bra
+Att jag inte riktigt kan få mina saker att ligga rätt inne i mitt grid, jag lyckades få det som jag ville med margin och använding utav procent. Men nu ville jag få det att ligga rätt med flex. Då så flexar den både boxen jag vill ha i hörnet och texten samtidigt vilket jag inte vill. Jag vill kunna kontrollera båda inviduellt så jag kan lägga dom på varsin sida.
+# Vad jag ska göra nästa 
+Lösa ovanstående problem och fortsätta med mobil sidan tills vidare!
+
+
 # 19/04/11
 # Det som gick bra
 Jag börja implemitera sidan i VS. Hunnit klart med min skiss trillräckligt långt så jag har en bra bild på hur sidan kommer att se ut.
