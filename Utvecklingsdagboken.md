@@ -1,3 +1,14 @@
+# 19/05/09
+# Det som gick bra
+Att jag hann klart hela min första mobil sida, lyckades lösa alla mina problem med min layout!
+
+# Det som gick mindre bra
+Att jag inte hade en korrekt map struktur vilket gjorde att jag inte kunde länka mina bilder till dokumentet rätt, men jag löste min map struktur. Det som återstår är att jag inte hunnit så långt på min desktopsida.
+
+# Vad jag ska göra nästa 
+Göra en desktop version!
+
+
 # 19/04/25
 # Det som gick bra
 Jag löste mitt problem med gridet genom att jag skapa induviduella divar till varje plats i gridet, det blir lite mer kod att skriva men tycker att det är lättare att förstå sig på. Sedan lade jag in min bilder i topp text, i gridet.
