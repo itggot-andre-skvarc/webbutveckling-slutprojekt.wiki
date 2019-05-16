@@ -1,3 +1,15 @@
+# 19/05/16
+# Det som gick bra
+Jag har äntligen börjat på min  desktop sida och kommit på en bit på den, är ganksa nöjd! Kändes väldigt skönt att man förstår media queries hyfsat.
+
+# Det som gick mindre bra
+Att jag gjort det efter deadline:/
+
+# Vad jag ska göra nästa 
+Förbättra den på alla sätt som går!
+
+
+
 # 19/05/09
 # Det som gick bra
 Att jag hann klart hela min första mobil sida, lyckades lösa alla mina problem med min layout!
